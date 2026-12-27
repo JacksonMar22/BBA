@@ -1,4 +1,4 @@
-# Basketball Bench App
+# BBA: Basketball Bench App
 
 A courtside bench tracker for the iPad: game clock and shot clock, play calls and points per possession, opponent plays stamped with the game clock, player and opponent fouls, lineups, timeouts, and a season record.
 
@@ -20,4 +20,4 @@ A courtside bench tracker for the iPad: game clock and shot clock, play calls an
 
 ## Installing on the iPad
 
-GitHub Pages serves the `docs/` folder at https://jacksonmar22.github.io/Basketball-Bench-App/ (Settings → Pages → Deploy from a branch → `main`, `/docs`). Open that link in Safari, then tap Share → Add to Home Screen. After the first visit it opens with no internet. Games are saved on the iPad itself; use Settings → Back up all games to keep a copy.
+GitHub Pages serves the `docs/` folder at https://jacksonmar22.github.io/BBA/ (Settings → Pages → Deploy from a branch → `main`, `/docs`). Open that link in Safari, then tap Share → Add to Home Screen. After the first visit it opens with no internet. Games are saved on the iPad itself; use Settings → Back up all games to keep a copy.
