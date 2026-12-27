@@ -7,17 +7,17 @@ A courtside bench tracker for the iPad: game clock and shot clock, play calls an
 | Path | What it is |
 | --- | --- |
 | `index.html` | The main app, as one page. This is the file to edit. |
-| `build_app.py` | Builds the Home Screen version in `app/` from `index.html`. |
-| `app/` | The Home Screen (installable, works offline) version: `index.html`, `manifest.json`, `sw.js` for offline use, and the app icons. |
+| `build_app.py` | Builds the Home Screen version in `docs/` from `index.html`. |
+| `docs/` | The Home Screen (installable, works offline) version: `index.html`, `manifest.json`, `sw.js` for offline use, and the app icons. |
 
 ## Making a change
 
 1. Edit `index.html`.
-2. Run `python3 build_app.py` to rebuild `app/index.html`.
+2. Run `python3 build_app.py` to rebuild `docs/index.html`.
 3. Commit both.
 
-`app/index.html` is generated, so don't edit it by hand: the next build overwrites it.
+`docs/index.html` is generated, so don't edit it by hand: the next build overwrites it.
 
 ## Installing on the iPad
 
-Serve the `app/` folder from any HTTPS web host, open it in Safari, then tap Share → Add to Home Screen. After the first visit it opens with no internet. Games are saved on the iPad itself; use Settings → Back up all games to keep a copy.
+GitHub Pages serves the `docs/` folder at https://jacksonmar22.github.io/Basketball-Bench-App/ (Settings → Pages → Deploy from a branch → `main`, `/docs`). Open that link in Safari, then tap Share → Add to Home Screen. After the first visit it opens with no internet. Games are saved on the iPad itself; use Settings → Back up all games to keep a copy.

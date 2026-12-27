@@ -1,4 +1,4 @@
-# Builds the standalone Home Screen app (app/) from index.html.
+# Builds the standalone Home Screen app (docs/, served by GitHub Pages) from index.html.
 import re, pathlib
 root = pathlib.Path(__file__).parent
 s = (root / 'index.html').read_text()
@@ -67,5 +67,5 @@ async function connect(){
 ''' + s[j:]
 R("case 'settings':{const c=S.cfg;", "case 'settings':{showBk();const c=S.cfg;")
 s = s.replace('<meta name="claude:search"', '<meta name="description"')
-(root / 'app' / 'index.html').write_text(s)
+(root / 'docs' / 'index.html').write_text(s)
 print('built', len(s))
